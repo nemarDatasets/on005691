@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SpinalExpect_Invasive",
-  "description": "This dataset contains invasive electrophysiological recordings from the human cervical spinal cord in patients with neuropathic pain who had epidural electrodes implanted for pain management. The study investigates whether temporal expectation, manipulated via variable versus fixed cue-to-stimulus intervals, influences initial sensory processing of median nerve stimulation at the level of the spinal cord. Eight patients performed a counting task while receiving auditory cues followed by single or double electric median nerve stimuli.",
-  "methods_description": "Recordings were obtained from eight epidural contacts placed alongside the dorsal cervical spinal cord in each patient, with the fourth contact (from caudal) as reference and a ground wire twisted around the wire for the sixth contact. In each trial, an auditory cue preceded electric median nerve stimulation at the left wrist, with the cue-to-stimulus interval either fixed (1100 ms) or randomly varied (100-2100 ms) across alternating blocks. Subjects silently counted rare trials containing two rapid-succession stimuli (80 ms ISI) and reported the count at block end.",
+  "description": "Invasive epidural recordings from the cervical spinal cord of eight patients with neuropathic pain and implanted epidural electrodes, collected to test whether temporal expectation influences initial sensory processing in the human spinal cord. Participants received left median nerve stimulation preceded by an auditory cue, with the cue-stimulus interval either fixed (1100 ms) or randomly varied (100-2100 ms) across alternating blocks. Participants silently counted rare double-stimulus trials (80 ms ISI).",
+  "methods_description": "Eight epidural contacts (3 mm length, 1 mm spacing) were placed along the dorsal cervical spinal cord, with the fourth contact from the caudal end as reference. Trials consisted of an auditory cue followed by electric median nerve stimulation at the left wrist, with occasional deviant trials containing two stimuli 80 ms apart. Blocks of about 5 minutes alternated between fixed and variable cue-stimulus intervals.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -17,12 +17,10 @@
   },
   "keywords": [
     {
-      "term": "Spinal Cord",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013116"
+      "term": "spinal cord electrophysiology"
     },
     {
-      "term": "sensory processing"
+      "term": "intracranial EEG"
     },
     {
       "term": "temporal expectation"
@@ -31,13 +29,17 @@
       "term": "median nerve stimulation"
     },
     {
-      "term": "epidural electrodes"
+      "term": "somatosensory processing"
     },
     {
-      "term": "neuropathic pain"
+      "term": "Spinal Cord",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013116"
     },
     {
-      "term": "electrophysiology"
+      "term": "Neuralgia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009437"
     }
   ],
   "related_identifiers": [
@@ -71,7 +73,7 @@
     {
       "funder_name": "Deutsche Forschungsgemeinschaft",
       "award_number": "425899996",
-      "award_title": "SFB-1436 TPC03"
+      "award_title": "Sonderforschungsbereich SFB-1436 TPC03"
     }
   ],
   "resource_type_general": "Dataset",
@@ -80,7 +82,7 @@
     "ieeg"
   ],
   "sizes": [
-    "757.5 MB (25 files)"
+    "722 MB (25 files)"
   ],
   "formats": [
     ".eeg",
