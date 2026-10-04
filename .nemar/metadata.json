@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SpinalExpect_Invasive",
-  "description": "Invasive epidural recordings from the cervical spinal cord of eight patients with neuropathic pain and implanted epidural electrodes, collected to test whether temporal expectation influences initial sensory processing in the human spinal cord. Participants received left median nerve stimulation preceded by an auditory cue, with the cue-stimulus interval either fixed (1100 ms) or randomly varied (100-2100 ms) across alternating blocks. Participants silently counted rare double-stimulus trials (80 ms ISI).",
-  "methods_description": "Eight epidural contacts (3 mm length, 1 mm spacing) were placed along the dorsal cervical spinal cord, with the fourth contact from the caudal end as reference. Trials consisted of an auditory cue followed by electric median nerve stimulation at the left wrist, with occasional deviant trials containing two stimuli 80 ms apart. Blocks of about 5 minutes alternated between fixed and variable cue-stimulus intervals.",
+  "description": "Invasive epidural recordings from the cervical spinal cord of eight patients with neuropathic pain and implanted epidural electrodes, collected to test whether temporal expectation alters initial sensory processing in the human spinal cord. Participants received median nerve stimulation preceded by an auditory cue, with the cue-to-stimulus interval either fixed (1100 ms) or randomly varied (100-2100 ms) in alternating blocks. Participants silently counted rare double-stimulus trials (80 ms ISI).",
+  "methods_description": "Eight epidural contacts (3 mm length, 1 mm spacing) were placed alongside the dorsal cervical spinal cord, with the fourth contact from the caudal end serving as the reference. Left median nerve electric stimulation followed an auditory cue in blocks of about 5 minutes. Participants counted rare double-stimulus trials and reported the count at the end of each block.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -17,10 +17,10 @@
   },
   "keywords": [
     {
-      "term": "spinal cord electrophysiology"
+      "term": "intracranial EEG"
     },
     {
-      "term": "intracranial EEG"
+      "term": "spinal cord"
     },
     {
       "term": "temporal expectation"
@@ -32,14 +32,14 @@
       "term": "somatosensory processing"
     },
     {
-      "term": "Spinal Cord",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013116"
-    },
-    {
       "term": "Neuralgia",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009437"
+    },
+    {
+      "term": "Spinal Cord",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013116"
     }
   ],
   "related_identifiers": [
