@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "dataset_id": "on005691",
+  "source": "openneuro",
+  "source_id": "ds005691",
   "title": "SpinalExpect_Invasive",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "Max-Philipp Stenner": {},
     "Cindy Marquez Nossa": {},
@@ -13,78 +13,30 @@
     "Matthias Deliano": {},
     "Lars Buentjen": {}
   },
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds005691.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on005691",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on005691",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "IsIdenticalTo"
     }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.6",
+  "recording_modality": [
+    "ieeg"
+  ],
+  "datatypes": [
+    "ieeg"
   ],
   "funding_references": [
     {
-      "funder_name": "VolkswagenStiftung",
-      "award_number": "92977",
-      "award_title": "Freigeist Fellowship"
+      "funder_name": "M.-P.S. was supported by a VolkswagenStiftung Freigeist Fellowship project-ID 92977."
     },
     {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "425899996",
-      "award_title": "Sonderforschungsbereich SFB-1436 TPC03"
+      "funder_name": "M.-P.S. and E.A. received funding from a Deutsche Forschungsgemeinschaft Sonderforschungsbereich SFB-1436 TPC03 project-ID 425899996."
     }
   ],
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "sizes": [
-    "722 MB (25 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "description": "Invasive epidural recordings from the cervical spinal cord of eight patients with neuropathic pain who had epidural electrodes implanted. The dataset tests whether temporal expectation influences initial sensory processing in the human spinal cord. Patients received left median nerve stimulation preceded by an auditory cue, with the cue-stimulus interval either fixed at 1100 ms or randomly varied between 100 and 2100 ms in alternating blocks.",
-  "methods_description": "Eight epidural contacts (3 mm length, 1 mm spacing) were placed along the dorsal cervical spinal cord, with the fourth contact from the caudal end as reference. Patients silently counted rare double median nerve stimuli (80 ms ISI) and reported the count at the end of each block of about 5 minutes.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "spinal cord"
-    },
-    {
-      "term": "temporal expectation"
-    },
-    {
-      "term": "median nerve stimulation"
-    },
-    {
-      "term": "somatosensory processing"
-    },
-    {
-      "term": "epidural recording"
-    },
-    {
-      "term": "Spinal Cord",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013116"
-    }
-  ],
-  "source_hash": "5502060289b22da62eb98fa4d2316da00920a86277454c9676f9a2e82abebb09"
+  "acknowledgements": "We would like to thank Hans-Juergen Warmbold and Anne Katrin Baum for their technical support."
 }
